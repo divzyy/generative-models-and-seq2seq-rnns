@@ -1,0 +1,37 @@
+# Data (Kaggle / course-provided, not redistributed)
+anime.zip
+anime/
+*.npy
+
+# Training artefacts
+Output/
+results/
+*.h5
+*.keras
+*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Reports (not published)
+report/
+reports/
+*.pdf
+
+# Model weights, logs and secrets
+*.pt
+*.pth
+*.ckpt
+*.weights.h5
+logs/
+*.log
+.env
